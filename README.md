@@ -22,4 +22,4 @@ Recurso educativo (eXeLearning) para conocer la placa **micro:bit v2** y aprende
 - [Un hogar inteligente](https://github.com/pablomoraga/microbitcasainteligente): REA completo con micro:bit para 5º de Primaria
 
 ## Licencia
-© Juan Pablo Moraga Romero. Obra publicada con licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+© Juan Pablo Moraga Romero. Obra publicada con licencia [Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es).
